@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Date Object Operations (DOM Output)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        h1 {
+            color: #007bff;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #4CAF50;
+            margin-top: 25px;
+            border-bottom: 1px dashed #ccc;
+            padding-bottom: 5px;
+        }
+        .result-box {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #333;
+            background-color: #fff;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 4px;
+            border-left: 5px solid #007bff;
+        }
+        .example-output {
+            font-weight: normal;
+            font-style: italic;
+            color: #666;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>JavaScript Date Object Operations</h1>
+    
+    <section>
+        <h2>Завдання 1: Створення та виведення дати</h2>
+        <p>Дата (20 лютого 2021, 3:12 ранку):</p>
+        <div id="task1Output" class="result-box"></div>
+    </section>
+
+    <section>
+        <h2>Завдання 2: День тижня у короткому форматі ('ПН', 'ВТ', ...)</h2>
+        <div id="task2Output" class="result-box"></div>
+        <div id="task2Example1" class="example-output"></div>
+        <div id="task2Example2" class="example-output"></div>
+    </section>
+
+    <section>
+        <h2>Завдання 3: Останній день місяця</h2>
+        <div id="task3Output" class="result-box"></div>
+        <div id="task3Example" class="example-output"></div>
+    </section>
+
+    <section>
+        <h2>Завдання 4: Кількість секунд до завтра</h2>
+        <div id="task4Output" class="result-box"></div>
+    </section>
+
+    <section>
+        <h2>Завдання 5: Форматування дати</h2>
+        <p>Тестування на датах, що пройшли:</p>
+        <div id="task5Output" class="result-box"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
